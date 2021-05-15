@@ -1,0 +1,1 @@
+Lakshmi S. Patel | IEEE Research Scholar | CSE - IIT Kharagpur  | Ex - Amazon, MakeMyTrip
